@@ -14,212 +14,116 @@
         </div>
         <div class="top-bar__section top-bar__section--center">
           <div class="top-bar__progress">
-            <span class="progress-label">Step 1 / 4</span>
+            <span class="progress-label">Step 2 / 4</span>
           </div>
         </div>
         <div class="top-bar__section top-bar__section--right">
-          <span class="status-badge status-badge--not-started">Not Started</span>
+          <span class="status-badge status-badge--in-progress">In Progress</span>
         </div>
       </header>
+
+      <nav class="nav-shell" aria-label="Primary">
+        <div class="nav-shell__inner">
+          <button
+            class="nav-shell__toggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+          >
+            <span class="nav-shell__toggle-icon"></span>
+          </button>
+          <ul class="nav-shell__links" data-nav-links>
+            <li class="nav-shell__item">
+              <a href="/dashboard" data-route="/dashboard" class="nav-shell__link">
+                Dashboard
+              </a>
+            </li>
+            <li class="nav-shell__item">
+              <a href="/saved" data-route="/saved" class="nav-shell__link">
+                Saved
+              </a>
+            </li>
+            <li class="nav-shell__item">
+              <a href="/digest" data-route="/digest" class="nav-shell__link">
+                Digest
+              </a>
+            </li>
+            <li class="nav-shell__item">
+              <a href="/settings" data-route="/settings" class="nav-shell__link">
+                Settings
+              </a>
+            </li>
+            <li class="nav-shell__item">
+              <a href="/proof" data-route="/proof" class="nav-shell__link">
+                Proof
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="nav-shell__panel" data-nav-panel>
+          <ul class="nav-shell__panel-list">
+            <li class="nav-shell__panel-item">
+              <a href="/dashboard" data-route="/dashboard" class="nav-shell__link">
+                Dashboard
+              </a>
+            </li>
+            <li class="nav-shell__panel-item">
+              <a href="/saved" data-route="/saved" class="nav-shell__link">
+                Saved
+              </a>
+            </li>
+            <li class="nav-shell__panel-item">
+              <a href="/digest" data-route="/digest" class="nav-shell__link">
+                Digest
+              </a>
+            </li>
+            <li class="nav-shell__panel-item">
+              <a href="/settings" data-route="/settings" class="nav-shell__link">
+                Settings
+              </a>
+            </li>
+            <li class="nav-shell__panel-item">
+              <a href="/proof" data-route="/proof" class="nav-shell__link">
+                Proof
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
 
       <main class="main">
         <section class="context-header">
           <div class="context-header__content">
-            <h1 class="context-header__title">
-              Foundation for a calm job notification product
-            </h1>
-            <p class="context-header__subtitle">
-              This screen defines the design system that future product flows will rely on. It focuses on structure, clarity, and restraint.
-            </p>
+            <h1 class="context-header__title" data-route-title></h1>
+            <p class="context-header__subtitle" data-route-subtitle></p>
           </div>
         </section>
 
         <section class="layout">
           <section class="layout__primary">
-            <div class="stack stack--24">
-              <article class="ds-card">
-                <header class="ds-card__header">
-                  <h2 class="ds-card__title">Color & typography tokens</h2>
-                  <p class="ds-card__subtitle">
-                    Centralized primitives for a consistent, calm interface.
-                  </p>
-                </header>
-                <div class="ds-card__body">
-                  <div class="token-grid">
-                    <div class="token">
-                      <div class="token__swatch token__swatch--bg"></div>
-                      <div class="token__content">
-                        <div class="token__label">Background</div>
-                        <div class="token__value">#F7F6F3</div>
-                      </div>
-                    </div>
-                    <div class="token">
-                      <div class="token__swatch token__swatch--text"></div>
-                      <div class="token__content">
-                        <div class="token__label">Primary text</div>
-                        <div class="token__value">#111111</div>
-                      </div>
-                    </div>
-                    <div class="token">
-                      <div class="token__swatch token__swatch--accent"></div>
-                      <div class="token__content">
-                        <div class="token__label">Accent</div>
-                        <div class="token__value">#8B0000</div>
-                      </div>
-                    </div>
-                    <div class="token">
-                      <div class="token__swatch token__swatch--success"></div>
-                      <div class="token__content">
-                        <div class="token__label">Success</div>
-                        <div class="token__value">Muted green</div>
-                      </div>
-                    </div>
-                    <div class="token">
-                      <div class="token__swatch token__swatch--warning"></div>
-                      <div class="token__content">
-                        <div class="token__label">Warning</div>
-                        <div class="token__value">Muted amber</div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </article>
-
-              <article class="ds-card">
-                <header class="ds-card__header">
-                  <h2 class="ds-card__title">Buttons</h2>
-                  <p class="ds-card__subtitle">
-                    Primary and secondary actions with consistent hierarchy.
-                  </p>
-                </header>
-                <div class="ds-card__body">
-                  <div class="stack stack--16">
-                    <div class="stack stack--16 stack--row">
-                      <button class="ds-button ds-button--primary">
-                        Primary action
-                      </button>
-                      <button class="ds-button ds-button--secondary">
-                        Secondary action
-                      </button>
-                      <button class="ds-button ds-button--ghost">
-                        Tertiary action
-                      </button>
-                    </div>
-                    <p class="ds-body-text">
-                      All buttons share the same border radius, typography, and interaction timing. The primary button uses the deep red accent; secondary and tertiary variants rely on neutral outlines.
-                    </p>
-                  </div>
-                </div>
-              </article>
-
-              <article class="ds-card">
-                <header class="ds-card__header">
-                  <h2 class="ds-card__title">Form elements</h2>
-                  <p class="ds-card__subtitle">
-                    Inputs and labels designed for clarity and focus.
-                  </p>
-                </header>
-                <div class="ds-card__body">
-                  <form class="form-grid" novalidate>
-                    <div class="form-field">
-                      <label class="form-label" for="job-title">Job title</label>
-                      <input
-                        id="job-title"
-                        class="ds-input"
-                        type="text"
-                        placeholder="E.g. Senior Product Designer"
-                      />
-                      <p class="form-support">
-                        Example-only label and placeholder. No logic is wired yet.
-                      </p>
-                    </div>
-
-                    <div class="form-field form-field--error">
-                      <label class="form-label" for="email-input">Notification email</label>
-                      <input
-                        id="email-input"
-                        class="ds-input"
-                        type="email"
-                        value="design-system@example"
-                        aria-invalid="true"
-                      />
-                      <p class="form-message form-message--error">
-                        The email format looks incomplete. Add a domain to continue, such as <code>.com</code>.
-                      </p>
-                    </div>
-                  </form>
-                </div>
-              </article>
-
-              <article class="ds-card">
-                <header class="ds-card__header">
-                  <h2 class="ds-card__title">Empty and guidance states</h2>
-                  <p class="ds-card__subtitle">
-                    Calm, instructive surfaces when there is no data yet.
-                  </p>
-                </header>
-                <div class="ds-card__body">
-                  <div class="empty-state">
-                    <div class="empty-state__icon" aria-hidden="true">–</div>
-                    <div class="empty-state__content">
-                      <h3 class="empty-state__title">No job notifications configured</h3>
-                      <p class="empty-state__body">
-                        When this screen is used in the product, it will show existing notification rules. Until then, use this pattern to explain what appears here and what to do next.
-                      </p>
-                      <div class="stack stack--16 stack--row">
-                        <button class="ds-button ds-button--primary">
-                          Define a first pattern
-                        </button>
-                        <button class="ds-button ds-button--secondary">
-                          View design guidelines
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </article>
-            </div>
+            <article class="ds-card" data-route-content>
+              <div class="ds-card__body">
+                <p class="ds-body-text">
+                  <!-- Placeholder content is rendered here by scripts.js -->
+                </p>
+              </div>
+            </article>
           </section>
 
           <aside class="layout__secondary">
-            <div class="stack stack--24">
-              <section class="ds-card">
-                <header class="ds-card__header">
-                  <h2 class="ds-card__title">Step context</h2>
-                  <p class="ds-card__subtitle">
-                    Why this screen exists and how it should feel.
-                  </p>
-                </header>
-                <div class="ds-card__body">
-                  <p class="ds-body-text">
-                    Treat this design system as the single source of truth for the job notification product. Every future screen should reuse these tokens, components, and layout patterns instead of creating new ones ad hoc.
-                  </p>
-                </div>
-              </section>
-
-              <section class="ds-card">
-                <header class="ds-card__header">
-                  <h2 class="ds-card__title">Copyable prompt</h2>
-                  <p class="ds-card__subtitle">
-                    Use this when extending the system to new flows.
-                  </p>
-                </header>
-                <div class="ds-card__body">
-                  <div class="prompt-box">
-                    <textarea
-                      class="prompt-box__input"
-                      readonly
-                    >Design this new screen using the established job notification design system. Keep the calm, intentional tone, reuse the existing layout (Top Bar → Context Header → Primary + Secondary → Proof Footer), and avoid introducing new colors, fonts, or spacing values.</textarea>
-                    <button class="ds-button ds-button--secondary prompt-box__button" type="button">
-                      Copy prompt
-                    </button>
-                  </div>
-                  <p class="prompt-box__hint">
-                    The button is intentionally not wired. It represents the canonical secondary action style for future interaction.
-                  </p>
-                </div>
-              </section>
-            </div>
+            <section class="ds-card" aria-hidden="true">
+              <header class="ds-card__header">
+                <h2 class="ds-card__title">Route shell only</h2>
+                <p class="ds-card__subtitle">
+                  Detailed content and flows will be added in a later step.
+                </p>
+              </header>
+              <div class="ds-card__body">
+                <p class="ds-body-text">
+                  This panel confirms that the current step focuses solely on the navigation shell and placeholder pages. No product data, logic, or configuration is present yet.
+                </p>
+              </div>
+            </section>
           </aside>
         </section>
       </main>
